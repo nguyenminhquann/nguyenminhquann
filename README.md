@@ -5,6 +5,7 @@
 ![HUTECH](https://img.shields.io/badge/HUTECH-K24%20IT-1F2937?style=flat-square)
 ![Location](https://img.shields.io/badge/Ho%20Chi%20Minh%20City-Vietnam-374151?style=flat-square)
 [![Email](https://img.shields.io/badge/Email-nguyenminhquann.work%40gmail.com-2563EB?style=flat-square&logo=gmail&logoColor=white)](mailto:nguyenminhquann.work@gmail.com)
+
 Information Technology student at **HUTECH**. Currently strengthening my programming & IT fundamentals and starting my journey into **Linux, Computer Networking, Cloud, and Security**.
 
 ---
